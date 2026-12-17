@@ -2,3 +2,21 @@
 @media(max-width:850px){.nav{gap:16px}.hero{grid-template-columns:1fr .8fr}.hero-art{transform:scale(.82)}.project-card,.project-card.reverse{grid-template-columns:1fr}.project-card.reverse .project-visual{order:0}.project-visual{min-height:300px}.project-info{padding:26px}.about-grid{gap:35px}}
 @media(max-width:650px){.section-wrap{width:min(100% - 36px,540px)}.topbar{height:70px;padding:0 18px}.menu-toggle{display:flex;flex-direction:column;gap:5px;padding:8px}.menu-toggle span{display:block;width:22px;height:2px;background:#e9edf7}.nav{display:none;position:absolute;top:69px;left:0;right:0;padding:18px;background:#0e121d;border-bottom:1px solid #30384c;flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:12px}.nav .nav-cta{margin-top:8px;text-align:center}.hero{display:block;padding-top:70px;padding-bottom:70px;min-height:auto}.hero h1{font-size:76px;letter-spacing:-5px}.hero h2{font-size:15px}.hero-intro{font-size:13px}.hero-meta{gap:12px;margin-top:40px}.hero-art{height:300px;transform:scale(.75);margin:-5px -35px 0}.scroll-cue{bottom:8px}.section-block{padding-top:75px}.about-grid{grid-template-columns:1fr;gap:22px;padding-top:30px}.section-title{font-size:37px}.about-text{font-size:13px}.about-facts{gap:20px}.section-heading{display:block;margin:30px 0 25px}.section-aside{margin-top:15px}.skill-grid{grid-template-columns:1fr 1fr;gap:9px}.skill-card{padding:17px;min-height:155px}.project-visual{min-height:260px}.project-info h3{font-size:21px}.project-info{padding:23px 20px}.timeline{padding:22px 17px;gap:13px}.timeline-top{display:block}.date-pill{display:inline-block;margin-top:10px}.education-card{padding:17px;gap:13px}.edu-icon{width:45px;height:45px;flex-shrink:0}.edu-main h3{font-size:14px}.edu-side{font-size:14px}.contact-section{margin-top:75px;padding:55px 0}.contact-inner h2{font-size:51px;letter-spacing:-2px}.contact-details{gap:13px;flex-direction:column}.footer-inner{padding:20px 0;flex-wrap:wrap}.footer-inner>span:nth-child(2){order:3;width:100%}}
 @media(max-width:380px){.skill-grid{grid-template-columns:1fr}.hero h1{font-size:65px}.hero-art{margin-left:-55px;margin-right:-55px}}
+
+
+/* Portfolio refresh: clear project actions and the Green Commute project visual */
+.project-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.project-links a{display:inline-flex;align-items:center;gap:9px;padding:9px 12px;border:1px solid #46506a;border-radius:6px;color:#dce4f4;font:10px 'DM Mono',monospace;transition:background .2s,border-color .2s,transform .2s}
+.project-links a:hover{background:#1a2635;border-color:#70dfcc;color:#82ead5;transform:translateY(-2px)}
+.commute-visual{background:radial-gradient(circle at 52% 45%,#285b50 0,#183b38 44%,#101923 80%)}
+.commute-window{width:76%;padding:23px;border:1px solid #80cbb04a;border-radius:12px;background:#10231feF;box-shadow:0 25px 60px #0008;transform:rotate(-3deg);display:flex;flex-direction:column;gap:12px}
+.commute-window>span,.commute-window small{font:8px 'DM Mono',monospace;letter-spacing:1.2px;color:#91c9b5}
+.commute-window>strong{font-size:22px;letter-spacing:-1px;color:#e5fff3}
+.commute-metric{display:flex;align-items:center;gap:9px;padding:13px;border-radius:7px;background:#1b4238;color:#77e4c3;font-size:20px}
+.commute-metric b{font:9px 'DM Mono',monospace;letter-spacing:.8px}
+.commute-route{height:38px;display:flex;align-items:center;justify-content:space-between;position:relative}
+.commute-route:before{content:"";position:absolute;left:5%;right:5%;height:2px;background:#4e8877}
+.commute-route i{width:11px;height:11px;border-radius:50%;background:#82e1c0;border:3px solid #1a3c33;z-index:1}
+.commute-window small{font-size:7px}
+:focus-visible{outline:2px solid #7be3ce;outline-offset:4px;border-radius:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
