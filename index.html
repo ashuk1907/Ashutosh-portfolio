@@ -32,7 +32,7 @@
         <p class="hero-intro">I build practical AI applications — from machine learning models and computer vision workflows to LLM-powered tools that make information easier to use.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
-          <a class="button button-ghost" href="assets/Ashutosh-Kumar-Resume.docx" download>Download resume <span>↓</span></a>
+          <a class="button button-ghost" href="Ashutosh_Kumar_AI_GenAI_Portfolio/ashutosh-ai-portfolio/assets/Ashutosh-Kumar-Resume.docx" download>Download resume <span>↓</span></a>
         </div>
         <div class="hero-meta"><span><b>01</b> MACHINE LEARNING</span><span><b>02</b> LLM APPLICATIONS</span><span><b>03</b> PYTHON DEVELOPMENT</span></div>
       </div>
@@ -74,13 +74,13 @@
 
     <section class="section-wrap section-block" id="projects">
       <div class="section-label"><span>03 / SELECTED WORK</span><span class="label-line"></span></div>
-      <div class="section-heading"><div><p class="overline">PROJECTS</p><h2 class="section-title">Ideas into <span class="gradient-text">applications.</span></h2></div><p class="section-aside">A selection of AI, ML and software projects. Project links can be added when the repositories are published.</p></div>
+      <div class="section-heading"><div><p class="overline">PROJECTS</p><h2 class="section-title">Ideas into <span class="gradient-text">applications.</span></h2></div><p class="section-aside">Selected projects with working source repositories. Explore the implementation, setup instructions and technical decisions behind each build.</p></div>
 
       <article class="project-card featured">
         <div class="project-visual rag-visual"><div class="visual-window"><div class="window-bar"><i></i><i></i><i></i><span>knowledge_assistant.py</span></div><div class="doc-chip">PDF DOCUMENT <b>↗</b></div><div class="rag-lines"><i></i><i></i><i></i><i></i></div><div class="retrieval"><span>FAISS RETRIEVAL</span><b>TOP-K MATCHES</b><em>01</em><em>02</em><em>03</em></div><div class="answer-chip">Grounded answer + source citations <b>✓</b></div></div><div class="visual-index">PROJECT / 01</div></div>
         <div class="project-info"><div class="project-topline"><span class="project-type">GENERATIVE AI · RAG</span><span class="project-number">01</span></div><h3>RAG Knowledge Assistant <span class="title-light">with Evaluation</span></h3><p>Built a document Q&A application that processes technical PDFs, retrieves relevant passages and generates answers grounded in source content.</p>
           <ul><li>Extracts page-level PDF text and splits it into overlapping chunks for embedding.</li><li>Stores embeddings in a local FAISS index and retrieves relevant passages for each question.</li><li>Returns context-grounded answers with source filename and page-number references.</li><li>Includes an evaluation workflow for Hit Rate@5, response latency and manually reviewed answer correctness.</li></ul>
-          <div class="tags"><span>Python</span><span>FastAPI</span><span>Streamlit</span><span>LangChain</span><span>FAISS</span><span>OpenAI Embeddings</span></div>
+          <div class="tags"><span>Python</span><span>FastAPI</span><span>Streamlit</span><span>LangChain</span><span>FAISS</span><span>OpenAI Embeddings</span></div><div class="project-links"><a href="https://github.com/ashuk1907/rag-knowledge-assistant" target="_blank" rel="noopener noreferrer">View source code ↗</a></div>
         </div>
       </article>
 
@@ -88,16 +88,21 @@
         <div class="project-visual analyst-visual"><div class="chart-window"><div class="chart-head"><span>DATA INSIGHTS</span><b>↗</b></div><div class="chart-question">“Which region has the highest total sales?”</div><div class="chart-bars"><i style="height:42%"></i><i style="height:68%"></i><i style="height:54%"></i><i style="height:88%"></i><i style="height:61%"></i></div><div class="chart-labels"><span>N</span><span>S</span><span>E</span><span>W</span><span>C</span></div><div class="chart-foot"><span>LLM TOOL CALL</span><b>PANDAS / SQL</b></div></div><div class="visual-index">PROJECT / 02</div></div>
         <div class="project-info"><div class="project-topline"><span class="project-type">LLM APPLICATION · DATA ANALYTICS</span><span class="project-number">02</span></div><h3>LLM Data Analyst Agent</h3><p>An interactive analytics application that lets users ask questions about CSV and SQLite data in plain English, then presents the analysis as an explanation, table and chart.</p>
           <ul><li>Uses an OpenAI tool-calling workflow to select Pandas or SQL analysis based on the data source and schema.</li><li>Supports sample datasets, user-uploaded CSV files and a sample SQLite database.</li><li>Implements read-only SQL execution, expression-level Pandas validation and a limited retry loop.</li><li>Displays generated results and Plotly charts in Streamlit, with a small benchmark against known answers.</li></ul>
-          <div class="tags"><span>Python</span><span>OpenAI GPT-4.1-mini</span><span>Pandas</span><span>SQL</span><span>SQLite</span><span>Plotly</span><span>Streamlit</span></div>
+          <div class="tags"><span>Python</span><span>OpenAI API</span><span>Pandas</span><span>SQL</span><span>SQLite</span><span>Plotly</span><span>Streamlit</span></div><div class="project-links"><a href="https://github.com/ashuk1907/llm-data-analyst-agent" target="_blank" rel="noopener noreferrer">View source code ↗</a></div>
         </div>
       </article>
 
       <article class="project-card">
         <div class="project-visual yoga-visual"><div class="pose-frame"><div class="pose-person"><i class="head"></i><i class="torso"></i><i class="arm left"></i><i class="arm right"></i><i class="leg left"></i><i class="leg right"></i><b class="joint j1"></b><b class="joint j2"></b><b class="joint j3"></b><b class="joint j4"></b></div><div class="pose-label">POSE ANALYSIS <span>● LIVE</span></div></div><div class="visual-index">PROJECT / 03</div></div>
-        <div class="project-info"><div class="project-topline"><span class="project-type">MACHINE LEARNING · COMPUTER VISION</span><span class="project-number">03</span></div><h3>Yoga Pose Correction & Classification</h3><p>A computer-vision project focused on identifying yoga poses and comparing a detected pose with a reference pose to highlight mismatches.</p>
-          <ul><li>Explores pose estimation and body-keypoint extraction from images or video.</li><li>Classifies yoga poses and compares detected body positions against a correct reference.</li><li>Designed to provide corrective guidance based on pose differences.</li></ul>
-          <div class="tags"><span>Python</span><span>Computer Vision</span><span>Machine Learning</span><span>Pose Estimation</span></div>
+        <div class="project-info"><div class="project-topline"><span class="project-type">MACHINE LEARNING · COMPUTER VISION</span><span class="project-number">03</span></div><h3>Yoga Pose Correction & Classification</h3><p>A real-time yoga coaching prototype that uses webcam input, MediaPipe landmarks and joint-angle comparisons to recognise poses and point out form differences.</p>
+          <ul><li>Tracks body landmarks from a webcam feed and calculates key joint angles for pose analysis.</li><li>Compares the detected pose with reference angles, including a left/right mirrored check.</li><li>Provides a pose score and targeted correction tips; the classifier supports Warrior, T Pose, Tree, Side Plank, Dolphin and Downward Dog.</li></ul>
+          <div class="tags"><span>Python</span><span>MediaPipe</span><span>OpenCV</span><span>Random Forest</span><span>Joint-angle analysis</span></div><div class="project-links"><a href="https://github.com/ashuk1907/YOGA-pose-correction" target="_blank" rel="noopener noreferrer">View source code ↗</a></div>
         </div>
+      </article>
+
+      <article class="project-card reverse">
+        <div class="project-visual commute-visual"><div class="commute-window"><span>GREEN COMMUTE</span><strong>CO₂ SAVINGS</strong><div class="commute-metric">↓ <b>LOWER IMPACT</b></div><div class="commute-route"><i></i><i></i><i></i><i></i></div><small>WALK · CYCLE · TRANSIT · CARPOOL</small></div><div class="visual-index">PROJECT / 04</div></div>
+        <div class="project-info"><div class="project-topline"><span class="project-type">WEB DEVELOPMENT · SUSTAINABILITY</span><span class="project-number">04</span></div><h3>Green Commute Campaign Microsite</h3><p>A responsive campaign website that encourages eco-friendly commuting through interactive tools and lightweight gamification.</p><ul><li>Includes a distance-based CO₂-savings estimator with illustrative emission assumptions.</li><li>Lets visitors record sustainable travel activities and earn Green Points.</li><li>Provides campaign sharing and a feedback flow with a rating interaction.</li></ul><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive UI</span></div><div class="project-links"><a href="https://github.com/ashuk1907/Green-Commute-Campaign-Project" target="_blank" rel="noopener noreferrer">View source code ↗</a></div></div>
       </article>
     </section>
 
@@ -129,7 +134,7 @@
         <h2>Let's build something<br><span class="gradient-text">intelligent.</span></h2>
         <p class="contact-copy">I'm interested in AI/ML, Generative AI and Python development opportunities. Feel free to reach out.</p>
         <div class="contact-actions"><a class="button button-primary" href="mailto:ashutoshkumar6476@gmail.com">Email me <span>↗</span></a><a class="button button-ghost" href="tel:+916201672912">Call <span>↗</span></a></div>
-        <div class="contact-details"><a href="mailto:ashutoshkumar6476@gmail.com">ashutoshkumar6476@gmail.com</a><a href="tel:+916201672912">+91 62016 72912</a><span>Bengaluru, India</span></div>
+        <div class="contact-details"><a href="mailto:ashutoshkumar6476@gmail.com">ashutoshkumar6476@gmail.com</a><a href="tel:+916201672912">+91 62016 72912</a><span>Bengaluru, India</span><a href="https://github.com/ashuk1907" target="_blank" rel="noopener noreferrer">GitHub · @ashuk1907 ↗</a></div>
       </div>
     </section>
   </main>
